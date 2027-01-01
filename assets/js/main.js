@@ -463,6 +463,35 @@ const projectData = {
     live: "https://kawal-warga.vercel.app/",
     github: "https://github.com/SasukeWN/KawalWarga",
   },
+  pawgress: {
+    title: "Pawgress — Retro Pixel Productivity & Study Dashboard",
+    titleID: "Pawgress — Dashboard Produktivitas & Belajar Pixel Retro",
+    cat: "Laravel Application",
+    catID: "Aplikasi Laravel",
+    img: "assets/img/app/pawgress-apps.png",
+    desc: "Pawgress is a two-person productivity and learning web app (built for Ilyasa and his partner) that brings together task lists, schedules, a Pomodoro focus timer, study notes, streaks, messaging, a Google Gemini AI chatbot, and a YouTube music player inside a pink-purple retro pixel dashboard featuring a cat mascot.",
+    descID: "Pawgress adalah web app produktivitas untuk dua orang (Ilyasa dan pasangannya) yang menggabungkan daftar tugas, jadwal, timer fokus Pomodoro, catatan belajar, streak, pesan, chatbot Google Gemini AI, dan pemutar musik YouTube dalam satu dashboard bertema pixel retro berwarna pink-ungu dengan maskot kucing.",
+    stack: "Laravel, PHP, Google Gemini AI, YouTube Player, JavaScript",
+    category: "Laravel / Productivity & EdTech",
+    categoryID: "Laravel / Produktivitas & EdTech",
+    features: [
+      "Daftar tugas, jadwal harian, dan catatan belajar terpadu untuk dua orang",
+      "Timer fokus Pomodoro dengan pelacakan streak belajar bersama",
+      "Chatbot asisten berbasis Google Gemini AI & fitur pesan",
+      "Pemutar musik YouTube terintegrasi langsung di dalam dashboard",
+      "Tema pixel retro berwarna pink-ungu lengkap dengan maskot kucing",
+    ],
+    featuresEN: [
+      "Integrated task lists, daily schedules, and study notes for two",
+      "Pomodoro focus timer with shared study streak tracking",
+      "Google Gemini AI chatbot assistant & built-in messaging",
+      "Integrated YouTube music player directly inside the dashboard",
+      "Pink-purple retro pixel theme complete with a cat mascot",
+    ],
+    tags: ["Laravel", "PHP", "Gemini AI", "Pomodoro", "YouTube Player", "Retro Pixel"],
+    live: "#",
+    github: "https://github.com/yasaramdh07/Pawgress-Podomoro-Learning-Management-System.git",
+  },
 };
 
 function openModal(key) {
